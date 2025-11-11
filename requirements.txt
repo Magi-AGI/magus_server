@@ -1,0 +1,7 @@
+fastapi>=0.110.0,<0.116.0
+uvicorn[standard]>=0.23.0,<0.32.0
+pydantic>=2.6.0,<3
+# Note: Hyperon (MeTTa) is optional for this MVP.
+# If you plan to enable MeTTa-backed scoring, install a 0.2.x build
+# compatible with your platform (often via WSL/Ubuntu):
+# hyperon>=0.2.1,<0.3
